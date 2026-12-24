@@ -452,6 +452,7 @@
             <item name="PAUD/TK (Taman Kanak-Kanak)/RA/Playgroup" description="Khusus kawasan atau titik" icon="presets/education/kindergarten.svg" type="node,closedway,relation">
                 <reference ref="school_base" />
                 <key key="amenity" value="kindergarten" />
+                <key key="education" value="kindergarten" />
                 <key key="isced:level" value="0" />
                 <text key="name" text="Nama TK" />
                 <text key="short_name" text="Singkatan (jika ada)" />
@@ -464,6 +465,7 @@
             <item name="Sekolah (SD/MI;SMP/MTs;SMA/MA/SMK)" description="Khusus kawasan atau titik" icon="presets/education/school.svg" type="node,closedway,relation">
                 <reference ref="school_base" />
                 <key key="amenity" value="school" />
+                <key key="education" value="school" />
                 <text key="name" text="Nama Sekolah" />
                 <text key="short_name" text="Singkatan (jika ada)" />
                 <text key="alt_name" text="Nama Alternatif (jika ada)" />
@@ -479,6 +481,7 @@
             <item name="Sekolah Dasar Negeri (SD Negeri/SDN)" description="Khusus kawasan atau titik" icon="presets/education/school.svg" type="node,closedway,relation">
                 <reference ref="school_base" />
                 <key key="amenity" value="school" />
+                <key key="education" value="school" />
                 <text key="name" text="Nama Sekolah" default="SD Negeri " />
                 <text key="short_name" text="Singkatan (jika ada)" default="SDN " />
                 <text key="alt_name" text="Nama Alternatif (jika ada)" />
@@ -493,6 +496,7 @@
             <item name="Sekolah Menengah Pertama Negeri (SMP Negeri/SMPN)" description="Khusus kawasan atau titik" icon="presets/education/school.svg" type="node,closedway,relation">
                 <reference ref="school_base" />
                 <key key="amenity" value="school" />
+                <key key="education" value="school" />
                 <text key="name" text="Nama Sekolah" default="SMP Negeri " />
                 <text key="short_name" text="Singkatan (jika ada)" default="SMPN " />
                 <text key="alt_name" text="Nama Alternatif (jika ada)" />
@@ -507,6 +511,7 @@
             <item name="Sekolah Menengah Atas/Kejuruan Negeri (SMA/K Negeri/SMA/KN)" description="Khusus kawasan atau titik" icon="presets/education/school.svg" type="node,closedway,relation">
                 <reference ref="school_base" />
                 <key key="amenity" value="school" />
+                <key key="education" value="school" />
                 <text key="name" text="Nama Sekolah" />
                 <text key="short_name" text="Singkatan (jika ada)" default="SMAN " />
                 <text key="alt_name" text="Nama Alternatif (jika ada)" />
